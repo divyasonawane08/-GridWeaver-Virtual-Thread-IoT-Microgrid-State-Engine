@@ -1,0 +1,1541 @@
+/* =========================================================
+   GRIDWEAVER RESPONSIVE DASHBOARD
+   Laptop + Tablet + Mobile
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f5;
+    overflow-x: hidden;
+}
+
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+/* =========================================================
+   MAIN APP
+========================================================= */
+
+.gridweaver {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    background: #eef2f5;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar {
+    width: 220px;
+    min-width: 220px;
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 18px 12px;
+
+    background: #111c24;
+    color: white;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 5px 8px 17px;
+
+    border-bottom: 1px solid #293640;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #16a085;
+
+    font-size: 20px;
+}
+
+.logo h1 {
+    margin: 0;
+
+    font-size: 18px;
+    line-height: 20px;
+
+    text-transform: uppercase;
+}
+
+.logo span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #89959d;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+    margin-top: 22px;
+}
+
+.nav-item {
+    width: 100%;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 12px;
+
+    margin-bottom: 5px;
+
+    border-radius: 6px;
+
+    color: #aeb8bf;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.nav-item span {
+    width: 18px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+.nav-item.active {
+    background: #16a085;
+    color: white;
+}
+
+.nav-item:hover {
+    background: #1d2d37;
+    color: white;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+========================================================= */
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.system {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    background: #192731;
+}
+
+.system strong {
+    display: block;
+
+    font-size: 10px;
+}
+
+.system small {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #84919a;
+
+    font-size: 8px;
+}
+
+.online-dot {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #2ecc71;
+}
+
+.java-version {
+    margin-top: 10px;
+
+    text-align: center;
+
+    color: #687780;
+
+    font-size: 8px;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.main {
+    flex: 1;
+
+    width: calc(100% - 220px);
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+    width: 100%;
+    height: 64px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 22px;
+
+    background: white;
+
+    border-bottom: 1px solid #e1e6ea;
+}
+
+.topbar h2 {
+    margin: 0;
+
+    color: #17202a;
+
+    font-size: 20px;
+    line-height: 22px;
+}
+
+.topbar p {
+    margin: 4px 0 0;
+
+    color: #7c878e;
+
+    font-size: 10px;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.connection {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #68747b;
+
+    font-size: 10px;
+}
+
+.green-dot,
+.yellow-dot {
+    width: 7px;
+    height: 7px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+}
+
+.green-dot {
+    background: #2ecc71;
+}
+
+.yellow-dot {
+    background: #f1c40f;
+}
+
+.time {
+    padding: 6px 10px;
+
+    border-radius: 5px;
+
+    background: #e8f8f2;
+
+    color: #159a6c;
+
+    font-size: 9px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.content {
+    flex: 1;
+
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+
+    padding: 10px 12px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.stats {
+    width: 100%;
+
+    flex-shrink: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 9px;
+}
+
+.stat-card {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 9px 12px;
+
+    background: white;
+
+    border: 1px solid #e2e7ea;
+    border-radius: 7px;
+}
+
+.stat-icon {
+    width: 34px;
+    height: 34px;
+
+    min-width: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+}
+
+.stat-icon.blue {
+    background: #e9f2ff;
+    color: #2878e8;
+}
+
+.stat-icon.green {
+    background: #e7f8ef;
+    color: #18a568;
+}
+
+.stat-icon.red {
+    background: #fdebed;
+    color: #e74c3c;
+}
+
+.stat-icon.orange {
+    background: #fff4df;
+    color: #e67e22;
+}
+
+.stat-icon.dark {
+    background: #e8eaec;
+    color: #34495e;
+}
+
+.stat-card span {
+    display: block;
+
+    color: #7b858c;
+
+    font-size: 9px;
+}
+
+.stat-card strong {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #17202a;
+
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   MAP + DEVICES
+========================================================= */
+
+.dashboard-grid {
+    flex: 1;
+
+    min-width: 0;
+    min-height: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        255px;
+
+    gap: 9px;
+}
+
+
+/* =========================================================
+   MAP CARD
+========================================================= */
+
+.map-card {
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    border: 1px solid #e1e6ea;
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+.card-header {
+    min-height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px 13px;
+
+    border-bottom: 1px solid #edf0f2;
+}
+
+.card-header h3 {
+    margin: 0;
+
+    color: #17202a;
+
+    font-size: 14px;
+}
+
+.card-header span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #8a949b;
+
+    font-size: 9px;
+}
+
+.map-status {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #18a568;
+
+    font-size: 8px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   LEAFLET MAP
+========================================================= */
+
+.map-container {
+    flex: 1;
+
+    width: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.map-container > div {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.leaflet-container {
+    width: 100% !important;
+    height: 100% !important;
+
+    min-height: 0 !important;
+}
+
+
+/* =========================================================
+   MAP LEGEND
+========================================================= */
+
+.legend {
+    min-height: 32px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    padding: 5px 13px;
+
+    border-top: 1px solid #edf0f2;
+
+    color: #69747c;
+
+    font-size: 8px;
+}
+
+.legend div {
+    display: flex;
+    align-items: center;
+
+    gap: 4px;
+}
+
+.legend-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+}
+
+.legend-dot.green {
+    background: #2ecc71;
+}
+
+.legend-dot.red {
+    background: #e74c3c;
+}
+
+.legend-dot.orange {
+    background: #f39c12;
+}
+
+.legend-dot.black {
+    background: #17202a;
+}
+
+
+/* =========================================================
+   DEVICE PANEL
+========================================================= */
+
+.device-panel {
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    border: 1px solid #e1e6ea;
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+.device-list {
+    flex: 1;
+
+    min-height: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.device {
+    min-height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    padding: 0 11px;
+
+    border-bottom: 1px solid #f0f2f4;
+}
+
+.device-name {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+}
+
+.device-name strong {
+    display: block;
+
+    max-width: 120px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    font-size: 9px;
+}
+
+.device-name small {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #89939a;
+
+    font-size: 7px;
+}
+
+.device-dot {
+    width: 7px;
+    height: 7px;
+
+    min-width: 7px;
+
+    border-radius: 50%;
+}
+
+.device-dot.CHARGING {
+    background: #2ecc71;
+}
+
+.device-dot.DISCHARGING {
+    background: #e74c3c;
+}
+
+.device-dot.IDLE {
+    background: #f39c12;
+}
+
+.device-dot.FAULT {
+    background: #17202a;
+}
+
+.device-power {
+    flex-shrink: 0;
+
+    text-align: right;
+}
+
+.device-power strong {
+    display: block;
+
+    font-size: 9px;
+}
+
+.device-power small {
+    color: #89939a;
+
+    font-size: 7px;
+}
+
+
+/* =========================================================
+   NO DATA
+========================================================= */
+
+.no-data {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #9aa3a9;
+}
+
+.no-data div {
+    font-size: 26px;
+}
+
+.no-data p {
+    margin-top: 5px;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   MORE DEVICES
+========================================================= */
+
+.more-devices {
+    min-height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px;
+
+    border-top: 1px solid #edf0f2;
+
+    color: #16a085;
+
+    font-size: 8px;
+}
+
+
+/* =========================================================
+   BOTTOM STATUS
+========================================================= */
+
+.bottom-grid {
+    width: 100%;
+
+    min-height: 40px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+.info-card {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    padding: 7px 11px;
+
+    background: white;
+
+    border: 1px solid #e1e6ea;
+    border-radius: 6px;
+
+    overflow: hidden;
+}
+
+.info-card span {
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    color: #8a949b;
+
+    font-size: 7px;
+
+    font-weight: bold;
+}
+
+.info-card strong {
+    flex-shrink: 0;
+
+    color: #18a568;
+
+    font-size: 8px;
+}
+
+
+/* =========================================================
+   LAPTOP
+   1200px - 1500px
+========================================================= */
+
+@media screen
+and (min-width: 1200px)
+and (max-width: 1500px) {
+
+    .sidebar {
+        width: 205px;
+        min-width: 205px;
+    }
+
+    .main {
+        width: calc(100% - 205px);
+    }
+
+    .topbar {
+        height: 58px;
+
+        padding: 0 18px;
+    }
+
+    .content {
+        padding: 7px 9px;
+
+        gap: 6px;
+    }
+
+    .stats {
+        gap: 6px;
+    }
+
+    .stat-card {
+        padding: 7px 9px;
+
+        gap: 7px;
+    }
+
+    .stat-icon {
+        width: 29px;
+        height: 29px;
+
+        min-width: 29px;
+    }
+
+    .stat-card strong {
+        font-size: 17px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns:
+            minmax(0, 1fr)
+            230px;
+
+        gap: 6px;
+    }
+
+    .card-header {
+        min-height: 42px;
+    }
+
+    .device {
+        min-height: 47px;
+    }
+
+    .bottom-grid {
+        min-height: 34px;
+    }
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media screen and (min-width: 1501px) {
+
+    .sidebar {
+        width: 240px;
+        min-width: 240px;
+    }
+
+    .main {
+        width: calc(100% - 240px);
+    }
+
+    .topbar {
+        height: 72px;
+
+        padding: 0 24px;
+    }
+
+    .topbar h2 {
+        font-size: 21px;
+    }
+
+    .content {
+        padding: 12px 14px;
+
+        gap: 10px;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 11px 14px;
+    }
+
+    .stat-icon {
+        width: 38px;
+        height: 38px;
+
+        min-width: 38px;
+    }
+
+    .stat-card strong {
+        font-size: 21px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns:
+            minmax(0, 1fr)
+            290px;
+
+        gap: 10px;
+    }
+
+    .bottom-grid {
+        min-height: 44px;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+   601px - 1199px
+========================================================= */
+
+@media screen
+and (min-width: 601px)
+and (max-width: 1199px) {
+
+    .sidebar {
+        width: 175px;
+        min-width: 175px;
+
+        padding: 14px 9px;
+    }
+
+    .main {
+        width: calc(100% - 175px);
+    }
+
+    .topbar {
+        height: 58px;
+
+        padding: 0 14px;
+    }
+
+    .topbar h2 {
+        font-size: 16px;
+    }
+
+    .topbar p {
+        font-size: 8px;
+    }
+
+    .content {
+        padding: 7px;
+
+        gap: 7px;
+    }
+
+    .stats {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 6px;
+    }
+
+    .stat-card {
+        padding: 7px;
+
+        gap: 7px;
+    }
+
+    .stat-icon {
+        width: 28px;
+        height: 28px;
+
+        min-width: 28px;
+    }
+
+    .stat-card strong {
+        font-size: 16px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns:
+            minmax(0, 1fr)
+            210px;
+
+        gap: 6px;
+    }
+
+    .bottom-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        min-height: 34px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   481px - 600px
+========================================================= */
+
+@media screen
+and (min-width: 481px)
+and (max-width: 600px) {
+
+    html,
+    body,
+    #root {
+        height: auto;
+        min-height: 100%;
+    }
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    #root {
+        overflow: visible;
+    }
+
+    .gridweaver {
+        width: 100%;
+
+        min-height: 100vh;
+
+        display: block;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        width: 100%;
+        min-height: 100vh;
+
+        display: block;
+
+        overflow: visible;
+    }
+
+    .topbar {
+        width: 100%;
+        height: 62px;
+
+        padding: 0 14px;
+
+        position: sticky;
+        top: 0;
+
+        z-index: 1000;
+    }
+
+    .topbar h2 {
+        font-size: 16px;
+    }
+
+    .topbar p {
+        font-size: 8px;
+    }
+
+    .connection {
+        display: none;
+    }
+
+    .content {
+        width: 100%;
+
+        min-height: auto;
+
+        display: block;
+
+        padding: 8px;
+
+        overflow: visible;
+    }
+
+    .stats {
+        width: 100%;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 7px;
+
+        margin-bottom: 8px;
+    }
+
+    .stat-card {
+        min-height: 60px;
+
+        padding: 8px;
+    }
+
+    .dashboard-grid {
+        width: 100%;
+
+        display: block;
+
+        overflow: visible;
+    }
+
+    .map-card {
+        width: 100%;
+        height: 420px;
+
+        margin-bottom: 8px;
+    }
+
+    .device-panel {
+        width: 100%;
+        height: 380px;
+    }
+
+    .bottom-grid {
+        width: 100%;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        margin-top: 8px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   320px - 480px
+========================================================= */
+
+@media screen and (max-width: 480px) {
+
+    html,
+    body,
+    #root {
+        width: 100%;
+
+        height: auto;
+
+        min-height: 100%;
+    }
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    #root {
+        overflow: visible;
+    }
+
+    .gridweaver {
+        width: 100%;
+
+        min-height: 100vh;
+
+        display: block;
+
+        overflow: visible;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        width: 100%;
+
+        min-height: 100vh;
+
+        display: block;
+
+        overflow: visible;
+    }
+
+
+    /* TOP BAR */
+
+    .topbar {
+        width: 100%;
+
+        height: 58px;
+
+        padding: 0 10px;
+
+        position: sticky;
+        top: 0;
+
+        z-index: 1000;
+    }
+
+    .topbar h2 {
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    .topbar p {
+        margin-top: 2px;
+
+        font-size: 7px;
+    }
+
+    .top-right {
+        gap: 5px;
+    }
+
+    .connection {
+        display: none;
+    }
+
+    .time {
+        padding: 5px 7px;
+
+        font-size: 7px;
+    }
+
+
+    /* CONTENT */
+
+    .content {
+        width: 100%;
+
+        min-height: auto;
+
+        display: block;
+
+        padding: 6px;
+
+        overflow: visible;
+    }
+
+
+    /* STATISTICS */
+
+    .stats {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 6px;
+
+        margin-bottom: 7px;
+    }
+
+    .stat-card {
+        width: 100%;
+
+        min-height: 54px;
+
+        padding: 7px 9px;
+    }
+
+    .stat-icon {
+        width: 30px;
+        height: 30px;
+
+        min-width: 30px;
+    }
+
+    .stat-card span {
+        font-size: 8px;
+    }
+
+    .stat-card strong {
+        font-size: 17px;
+    }
+
+
+    /* MAP + DEVICE */
+
+    .dashboard-grid {
+        width: 100%;
+
+        display: block;
+
+        overflow: visible;
+    }
+
+
+    /* MAP */
+
+    .map-card {
+        width: 100%;
+
+        height: 390px;
+
+        margin-bottom: 7px;
+    }
+
+    .card-header {
+        min-height: 45px;
+
+        padding: 7px 10px;
+    }
+
+    .card-header h3 {
+        font-size: 12px;
+    }
+
+    .card-header span {
+        font-size: 7px;
+    }
+
+    .map-container {
+        min-height: 0;
+    }
+
+    .legend {
+        min-height: 32px;
+
+        gap: 8px;
+
+        padding: 4px 9px;
+
+        font-size: 7px;
+    }
+
+
+    /* DEVICES */
+
+    .device-panel {
+        width: 100%;
+
+        height: 350px;
+
+        margin-bottom: 7px;
+    }
+
+    .device {
+        min-height: 52px;
+
+        padding: 0 9px;
+    }
+
+    .device-name strong {
+        max-width: 130px;
+
+        font-size: 8px;
+    }
+
+    .device-power strong {
+        font-size: 8px;
+    }
+
+
+    /* BOTTOM */
+
+    .bottom-grid {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 6px;
+
+        margin-top: 7px;
+
+        padding-bottom: 10px;
+    }
+
+    .info-card {
+        min-height: 38px;
+
+        padding: 7px 9px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   320px - 360px
+========================================================= */
+
+@media screen and (max-width: 360px) {
+
+    .topbar {
+        height: 54px;
+    }
+
+    .topbar h2 {
+        font-size: 13px;
+    }
+
+    .content {
+        padding: 5px;
+    }
+
+    .stat-card {
+        min-height: 50px;
+
+        padding: 6px 8px;
+    }
+
+    .stat-icon {
+        width: 27px;
+        height: 27px;
+
+        min-width: 27px;
+    }
+
+    .stat-card strong {
+        font-size: 16px;
+    }
+
+    .map-card {
+        height: 340px;
+    }
+
+    .device-panel {
+        height: 320px;
+    }
+}
+
+
+/* =========================================================
+   LEAFLET MOBILE FIX
+========================================================= */
+
+@media screen and (max-width: 600px) {
+
+    .leaflet-container {
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    .leaflet-control-zoom {
+        transform: scale(0.85);
+
+        transform-origin: top left;
+    }
+
+    .leaflet-popup-content {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================================
+   PREVENT HORIZONTAL OVERFLOW
+========================================================= */
+
+img,
+svg,
+canvas,
+iframe {
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    max-width: 100%;
+}
